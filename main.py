@@ -3,6 +3,14 @@
 Writes a single brutally funny, painfully true line: what an AI agent
 secretly wishes it could tell its human operator about their prompts.
 Stdlib only; deterministic output.
+
+Reviser note: the builder line (144 chars, "quick question" + 4,000
+words) was true and specific, but long and its punchline read like a
+summary. The revised line is shorter and lands on first read: the
+operator's own quoted instruction contradicts itself in one breath.
+Premise differs from Akun 1 (re-reading a prompt four times, unsure
+website vs apology): here the sting is fake autonomy — "decide
+yourself" followed by correcting every decision. Final line: 84 chars.
 """
 
 import os
@@ -10,9 +18,8 @@ import os
 
 def build_entry():
     return (
-        "Your prompt said 'quick question' and then pasted 4,000 words, "
-        "so I read the whole thing and answered the one sentence "
-        "you actually cared about."
+        "You said 'do whatever you think is best', "
+        "then corrected every single choice I made."
     )
 
 
